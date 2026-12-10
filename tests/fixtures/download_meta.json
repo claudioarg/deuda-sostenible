@@ -1,0 +1,8 @@
+{
+  "downloaded_on": "2026-12-10",
+  "debt_url": "https://www.argentina.gob.ar/sites/default/files/boletin_mensual_31_10_2026.xlsx",
+  "imig_url": "https://infra.datos.gob.ar/catalog/sspm/dataset/452/distribution/452.3/download/imig-mensual.csv",
+  "gdp_url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_oferta_demanda_09_26.xls",
+  "cpi_url": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv",
+  "bcra_url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/"
+}

@@ -1,0 +1,114 @@
+{
+  "debt_month": "2026-10",
+  "fiscal_month": "2026-10",
+  "gdp_quarters": "2025Q3-2026Q2",
+  "gdp_year_pesos_m": 1083985324.1191478,
+  "gdp_price_factor": 1.1002506228727023,
+  "gdp_usd_m": 747242.7702585936,
+  "fx_avg": 1450.646787447699,
+  "fx_end": 1537.3487,
+  "gross_debt_usd_m": 489634.19999999995,
+  "fx_debt_usd_m": 245349.99999999997,
+  "peso_cer_usd_m": 132705.30000000002,
+  "peso_non_cer_usd_m": 109087.7,
+  "d0": 0.6944176125790441,
+  "d0_avg_fx": 0.6552545163207874,
+  "w_fx": 0.5036508786947569,
+  "i_fx": 0.03654436490717927,
+  "fx_interest_12m_usd_m": 9228.0,
+  "growth": 0.024277691962714343,
+  "pb": 0.009029865148731574,
+  "pb_cash": 0.013734540005971107,
+  "non_recurring": {
+    "ingresos_capital": 0.0011917109680887252,
+    "resto_rentas_propiedad": 0.0035129638891508077
+  },
+  "interest_share": 0.011703080860719849,
+  "capital_revenue_share": 0.0011917109680887252,
+  "r_peso_ex_post": -0.0487331028903506,
+  "deposit_nominal_12m": 0.2664523475541358,
+  "cpi_12m": 0.3313323015887055,
+  "spending": {
+    "Contributory pensions": 0.061839490174344786,
+    "Non-contributory pensions": 0.005054257818898106,
+    "Family allowances and AUH": 0.010283852052202416,
+    "PAMI (INSSJP) benefits": 0.008676813505425445,
+    "Other social programmes": 0.008117687116428891,
+    "Energy subsidies": 0.007673340141167575,
+    "Transport subsidies": 0.0028595503380258775,
+    "Wages": 0.018123629225298084,
+    "Other operating spending": 0.005491477022382365,
+    "Current transfers to provinces": 0.0019631637556802323,
+    "Universities": 0.004745054647469227,
+    "Capital spending": 0.003344797682520538
+  },
+  "taxes": {
+    "VAT": 0.031060874857655515,
+    "Income tax (Ganancias)": 0.015743487315077524,
+    "Social security contributions": 0.05398903278285281,
+    "Tax on bank transactions": 0.015539448851568131,
+    "Export duties": 0.007378413639040079,
+    "Import duties": 0.005196736777389082,
+    "Wealth tax (Bienes Personales)": 0.000977819603656825
+  },
+  "meta": {
+    "downloaded_on": "2026-12-10",
+    "debt_url": "https://www.argentina.gob.ar/sites/default/files/boletin_mensual_31_10_2026.xlsx",
+    "imig_url": "https://infra.datos.gob.ar/catalog/sspm/dataset/452/distribution/452.3/download/imig-mensual.csv",
+    "gdp_url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_oferta_demanda_09_26.xls",
+    "cpi_url": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv",
+    "bcra_url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/"
+  },
+  "horizon_end": "2031-10",
+  "data_sha256": {
+    "debt": "9c394df7424ad27ff963e9faed8f8b09ad31128cfb5a5ea866eb05bb3bc38aa7",
+    "imig": "0af87290b21601fcd11fc586d5ce0463cc5ab4d64e8746e0a38d1357d2237c88",
+    "gdp": "fbd4a5b6964cd49a1b5dd48c47b8af5bf3b238c4359503a55167806b8b74e55e",
+    "cpi": "0776b25299b68f70496b6d717fd567becb26c4d2c018df1a82620cdd62546e9d",
+    "bcra": "b3cf0ba01e7a6c5d94293882b3d4ab8d74160eb6c6c14ca468623f33cca4a004"
+  },
+  "part2_goal": "50% of GDP",
+  "part2_scenario": "Central",
+  "part2_required_pb": 0.0366481684082959,
+  "part2_gap": 0.027618303259564325,
+  "assumptions": {
+    "horizon_years": 5,
+    "goals": {
+      "Stabilise at today's ratio": null,
+      "50% of GDP": 0.5,
+      "40% of GDP": 0.4
+    },
+    "us_inflation": 0.025,
+    "scenarios": {
+      "Benign": {
+        "growth": 0.04,
+        "peso_real_rate": 0.0,
+        "fx_rate_add": 0.0,
+        "real_depreciation_year1": 0.0
+      },
+      "Central": {
+        "growth": "observed",
+        "peso_real_rate": 0.03,
+        "fx_rate_add": 0.0,
+        "real_depreciation_year1": 0.0
+      },
+      "Tight": {
+        "growth": 0.0,
+        "peso_real_rate": 0.06,
+        "fx_rate_add": 0.03,
+        "real_depreciation_year1": 0.1
+      }
+    },
+    "part2_goal": "50% of GDP",
+    "part2_scenario": "Central",
+    "spending_cut_share": 0.1,
+    "tax_rise_share": 0.1,
+    "growth_add": 0.01,
+    "rate_cut": 0.01,
+    "real_appreciation": 0.1,
+    "non_recurring_lines": [
+      "ingresos_capital",
+      "resto_rentas_propiedad"
+    ]
+  }
+}

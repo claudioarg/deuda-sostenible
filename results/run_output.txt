@@ -1,0 +1,23 @@
+Data downloaded on 2026-12-10
+Debt month 2026-10, fiscal/CPI month 2026-10, GDP quarters 2025Q3-2026Q2
+Gross debt USD 489,634 m; FX share 50.4%; CER 132,705 m; non-CER pesos 109,088 m
+GDP 12 months to 2026-10: ARS 1,084.0 trillion (price factor 1.100); USD 747,243 m at average A3500 1,450.6
+Debt/GDP: 69.4% (debt in pesos at end-month FX 1,537.35, used) ; 65.5% (GDP in USD at average FX, sensitivity only)
+Primary balance 12m: 1.37% of GDP as reported; recurring 0.90% (used), excluding ingresos_capital 0.12%, resto_rentas_propiedad 0.35%
+Interest 1.17% of GDP; horizon 2026-10 to 2031-10
+Effective FX rate 3.65% (USD 9,228 m paid in 12 months)
+Real growth (last 4 quarters y/y) 2.43%
+Ex-post real deposit rate -4.9% (nominal 26.6%, CPI 33.1%)
+Part 2 goal 50% of GDP (Central): required 3.66%, gap 2.76 pp
+  Combination A. Mostly spending: 1.64 pp, gap left 1.12 pp
+  Combination B. Mostly revenue: 1.57 pp, gap left 1.19 pp
+  Combination C. Growth, rates and the exchange rate: 1.87 pp (computed jointly 1.83), gap left 0.89 pp
+  Benign   Stabilise at today's ratio   required  -2.29% gap -3.20 pp  Oct 2031 at today's pb 54.5%
+  Benign   50% of GDP                   required   1.86% gap +0.96 pp  Oct 2031 at today's pb 54.5%
+  Benign   40% of GDP                   required   4.00% gap +3.10 pp  Oct 2031 at today's pb 54.5%
+  Central  Stabilise at today's ratio   required  -0.25% gap -1.15 pp  Oct 2031 at today's pb 63.7%
+  Central  50% of GDP                   required   3.66% gap +2.76 pp  Oct 2031 at today's pb 63.7%
+  Central  40% of GDP                   required   5.68% gap +4.78 pp  Oct 2031 at today's pb 63.7%
+  Tight    Stabilise at today's ratio   required   4.29% gap +3.38 pp  Oct 2031 at today's pb 88.1%
+  Tight    50% of GDP                   required   7.80% gap +6.90 pp  Oct 2031 at today's pb 88.1%
+  Tight    40% of GDP                   required   9.61% gap +8.71 pp  Oct 2031 at today's pb 88.1%

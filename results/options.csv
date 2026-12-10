@@ -1,0 +1,25 @@
+id,kind,option,line_share_gdp,contribution,share_of_gap
+cut:Contributory pensions,Spending cut,Contributory pensions: cut 10%,0.06184,0.00618,0.22391
+cut:Non-contributory pensions,Spending cut,Non-contributory pensions: cut 10%,0.00505,0.00051,0.01830
+cut:Family allowances and AUH,Spending cut,Family allowances and AUH: cut 10%,0.01028,0.00103,0.03724
+cut:PAMI (INSSJP) benefits,Spending cut,PAMI (INSSJP) benefits: cut 10%,0.00868,0.00087,0.03142
+cut:Other social programmes,Spending cut,Other social programmes: cut 10%,0.00812,0.00081,0.02939
+cut:Energy subsidies,Spending cut,Energy subsidies: cut 10%,0.00767,0.00077,0.02778
+cut:Transport subsidies,Spending cut,Transport subsidies: cut 10%,0.00286,0.00029,0.01035
+cut:Wages,Spending cut,Wages: cut 10%,0.01812,0.00181,0.06562
+cut:Other operating spending,Spending cut,Other operating spending: cut 10%,0.00549,0.00055,0.01988
+cut:Current transfers to provinces,Spending cut,Current transfers to provinces: cut 10%,0.00196,0.00020,0.00711
+cut:Universities,Spending cut,Universities: cut 10%,0.00475,0.00047,0.01718
+cut:Capital spending,Spending cut,Capital spending: cut 10%,0.00334,0.00033,0.01211
+tax:VAT,Tax revenue,VAT: raise revenue 10%,0.03106,0.00311,0.11246
+tax:Income tax (Ganancias),Tax revenue,Income tax (Ganancias): raise revenue 10%,0.01574,0.00157,0.05700
+tax:Social security contributions,Tax revenue,Social security contributions: raise revenue 10%,0.05399,0.00540,0.19548
+tax:Tax on bank transactions,Tax revenue,Tax on bank transactions: raise revenue 10%,0.01554,0.00155,0.05627
+tax:Export duties,Tax revenue,Export duties: raise revenue 10%,0.00738,0.00074,0.02672
+tax:Import duties,Tax revenue,Import duties: raise revenue 10%,0.00520,0.00052,0.01882
+tax:Wealth tax (Bienes Personales),Tax revenue,Wealth tax (Bienes Personales): raise revenue 10%,0.00098,0.00010,0.00354
+growth,Growth,Real growth 1% higher every year,,0.00593,0.21463
+peso_rate,Interest rates,Real rate on peso debt 1% lower,,0.00298,0.10803
+fx_rate,Interest rates,Rate on FX debt 1% lower (cheaper lenders or market access),,0.00295,0.10695
+appreciation,Exchange rate,One-off 10% real appreciation in year 1,,0.00686,0.24824
+asset_sale,Asset sales,"One-off sale proceeds equal to capital revenue of the last 12 months, used to repay debt",0.00119,0.00024,0.00854
